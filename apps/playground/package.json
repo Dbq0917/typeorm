@@ -7,6 +7,9 @@
   "scripts": {
     "build": "tsc",
     "lint": "eslint",
+    "member:bench": "node --loader ts-node/esm src/member/benchmark.ts",
+    "member:demo": "node --loader ts-node/esm src/member/demo.ts",
+    "member:test": "node --loader ts-node/esm src/member/MemberService.test.ts",
     "start": "node --loader ts-node/esm src/index.ts",
     "typeorm": "typeorm-ts-node-esm -d ./src/ormconfig.ts"
   },
